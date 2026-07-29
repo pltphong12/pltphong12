@@ -2,8 +2,8 @@
 
 Hi! I'm Phan La Thanh Phong — a 4th-year student at the Academy of Cryptography Techniques (KMA), Vietnam.
 
-- **Education**: GPA 3.1/4
-- **Seeking**: Software Engineer (Java-Spring, TypeScript-Reatjs)
+- **Education**: GPA 3.2/4
+- **Seeking**: Fullstack Developer (Java-Spring, TypeScript-Reatjs)
 - **English**: TOEIC 690/990
 - **Contact**: phanlathanhphong19@gmail.com (see socials below)
 
