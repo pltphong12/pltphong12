@@ -1,12 +1,3 @@
-<h1 align="center">Hi there, I'm Phong </h1>
-<h3 align="center">Fullstack Developer · Spring Boot & React | Backend-focused</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/phan-phong-b8579332b/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:phanlathanhphong19@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-</p>
-
----
 ### About Me
  
 - Graduated in **Software Engineering** from the **Academy of Cryptography Techniques (KMA)**, Vietnam — GPA 3.2/4.0
