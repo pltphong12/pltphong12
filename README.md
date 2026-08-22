@@ -16,7 +16,6 @@
 - Comfortable using AI-assisted tools (**Claude Code, Cursor, GitHub Copilot**) to speed up development without losing code quality
 - English: TOEIC 690/990 (B2) — comfortable reading technical docs
 - Reach me at **phanlathanhphong19@gmail.com**
----
 
 ---
 ### Featured Projects
